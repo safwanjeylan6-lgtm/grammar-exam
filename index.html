@@ -3,6 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function(){
+  var h=location.hostname;
+  var ok=(h==="safwaacedemy.netlify.app"||h.endsWith(".safwaacedemy.netlify.app")||h==="localhost"||h==="127.0.0.1");
+  if(ok)return;
+  document.title="Exam Unavailable";
+  document.documentElement.innerHTML='<body style="margin:0;background:#081426;color:#e6eefb;font:16px/1.6 system-ui,sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;text-align:center"><div style="max-width:420px;padding:24px"><h1 style="font-size:1.3rem;margin:0 0 10px">Exam Unavailable Here</h1><p style="margin:0 0 18px;opacity:.8">This exam can only be taken on safwaacedemy.netlify.app. You will be redirected there shortly.</p><a href="https://safwaacedemy.netlify.app" style="color:#5ea0ff;font-weight:600">Go to safwaacedemy.netlify.app</a></div></body>';
+  setTimeout(function(){location.replace("https://safwaacedemy.netlify.app")},3000);
+  throw new Error("blocked-host");
+})();
+</script>
 <title>Safwa Academy – SafeExam</title>
 <style>
 :root{--bg:#f2f6fc;--card:#ffffff;--tx:#0b1f3a;--mu:#52627a;--ac:#1f5fbf;--ac2:#0b2a5b;--ok:#15803d;--bad:#b91c1c;--warn:#d97706;--bd:#d9e3f0;--bn:#0b2a5b;--onac:#ffffff;--sh:0 4px 18px rgba(11,42,91,.10);color-scheme:light}
